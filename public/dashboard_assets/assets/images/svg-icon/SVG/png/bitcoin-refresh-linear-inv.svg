@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24.131" height="24" viewBox="0 0 24.131 24">
+  <g id="bitcoin-refresh_linear" data-name="bitcoin-refresh/linear" transform="translate(0.061)">
+    <g id="vuesax_linear_bitcoin-refresh" data-name="vuesax/linear/bitcoin-refresh">
+      <g id="bitcoin-refresh">
+        <path id="Vector" d="M3.47,1.74,1.73,0,0,1.74" transform="translate(1 9.68)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        <path id="Vector-2" data-name="Vector" d="M0,0,1.74,1.74,3.48,0" transform="translate(19.53 12.58)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        <path id="Vector-3" data-name="Vector" d="M16.49,11.58V9.26A9.262,9.262,0,0,0,0,3.47" transform="translate(4.77 2.74)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        <path id="Vector-4" data-name="Vector" d="M0,0V2.32A9.262,9.262,0,0,0,16.49,8.11" transform="translate(2.74 9.68)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        <g id="Group">
+          <path id="Vector-5" data-name="Vector" d="M0,0H4.38A1.813,1.813,0,0,1,6.13,1.75,1.746,1.746,0,0,1,4.38,3.5H0Z" transform="translate(9 8.5)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+          <path id="Vector-6" data-name="Vector" d="M0,0H5A1.888,1.888,0,0,1,7,1.75,1.888,1.888,0,0,1,5,3.5H0Z" transform="translate(9 12)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+          <path id="Vector-7" data-name="Vector" d="M0,0V1.75" transform="translate(11.8 15.5)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+          <path id="Vector-8" data-name="Vector" d="M0,0V1.75" transform="translate(11.8 6.75)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        </g>
+        <path id="Vector-9" data-name="Vector" d="M0,0H24V24H0Z" fill="none" opacity="0"/>
+      </g>
+    </g>
+  </g>
+</svg>

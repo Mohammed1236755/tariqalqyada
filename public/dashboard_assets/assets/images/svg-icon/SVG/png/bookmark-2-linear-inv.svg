@@ -1,0 +1,9 @@
+<svg id="bookmark-2_linear" data-name="bookmark-2/linear" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <g id="vuesax_linear_bookmark-2" data-name="vuesax/linear/bookmark-2">
+    <g id="bookmark-2">
+      <path id="Vector" d="M7,0q3,0,3,3.03v7.05c0,1.99-1.41,2.76-3.14,1.72L5.54,11a1.147,1.147,0,0,0-1.08,0l-1.32.8C1.41,12.84,0,12.07,0,10.08V3.03Q0,0,3,0Z" transform="translate(7 2)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-2" data-name="Vector" d="M4.82.03C1.41.6,0,2.7,0,6.94V9.97c0,5.05,2,7.07,7,7.07h6c5,0,7-2.02,7-7.07V6.94C20,2.63,18.54.52,15,0" transform="translate(2 4.96)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-3" data-name="Vector" d="M0,0H24V24H0Z" transform="translate(24 24) rotate(180)" fill="none" opacity="0"/>
+    </g>
+  </g>
+</svg>

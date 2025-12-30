@@ -1,0 +1,92 @@
+body.dark-theme .login_wrapper {
+  background-color: #272937;
+}
+body.dark-theme .login_wrapper .login_wrapper_inner {
+  background-color: #1D1E2B;
+}
+body.dark-theme .login_wrapper .m-title h3 {
+  color: #fff;
+}
+body.dark-theme .login_wrapper .form-group input {
+  background-color: #272937;
+  border: 1px solid #272937;
+  color: #666;
+}
+body.dark-theme .login_wrapper .form-group input::placeholder {
+  color: #666666;
+}
+body.dark-theme .login_wrapper .form-group input:focus {
+  box-shadow: 0 0 0 4px #1D1E2B;
+  background-color: #272937;
+  background: #272937;
+}
+body.dark-theme .login_wrapper .form-group select {
+  background-color: #272937 !important;
+  background: #272937 !important;
+  border: 1px solid #272937;
+  color: #666;
+}
+body.dark-theme .login_wrapper .form-group select:focus {
+  box-shadow: 0 0 0 4px #2d2b2b;
+  background-color: #272937;
+  background: #272937;
+}
+body.dark-theme .login_wrapper .toggle-password {
+  color: #666666;
+}
+body.dark-theme .login_wrapper .footer_links li a {
+  color: #666666;
+  color: #fff;
+}
+body.dark-theme .register-steps .register-steps_step p {
+  color: #fff;
+}
+body.dark-theme .modal_styles .modal-content {
+  background-color: #1D1E2B;
+}
+body.dark-theme .modal_styles .form-group input:not([type=submit]) {
+  background: #272937 !important;
+  border: 1px solid #272937;
+  color: #666;
+}
+body.dark-theme .modal_styles .form-group input:not([type=submit]):focus {
+  box-shadow: 0 0 0 4px #2d2b2b;
+  background-color: #272937;
+  background: #272937;
+}
+body.dark-theme .modal_styles .form-group input[type=submit] {
+  border-color: transparent !important;
+}
+body.dark-theme .modal_styles .modal-title {
+  color: #fff;
+}
+body.dark-theme .modal_styles .m-link {
+  color: #fff;
+}
+body.dark-theme .modal-backdrop {
+  background-color: rgba(30, 30, 31, 0.6) !important;
+}
+body.dark-theme .was-validated .form-control:invalid, body.dark-theme .form-control.is-invalid, body.dark-theme .was-validated .custom-select:invalid, body.dark-theme .custom-select.is-invalid {
+  box-shadow: 0 0 2px 4px #cb3127;
+}
+body.dark-theme .m-submit-btn button, body.dark-theme .m-submit-btn a {
+  background-color: #560dc4;
+}
+body.dark-theme .back_btn {
+  background-color: #272937;
+  color: #fff;
+}
+body.dark-theme .login_wrapper .m-title p {
+  color: #fff;
+}
+
+body.dark-theme .login_wrapper .m-forget-password a,
+body.dark-theme .login_wrapper .m-new-register a {
+  color: #fff;
+}
+
+body.dark-theme .login_wrapper .footer_links li a svg, body.dark-theme .login_wrapper .footer_links li a path {
+  fill: #fff;
+}
+
+/*# sourceMappingURL=login-dark.css.map */

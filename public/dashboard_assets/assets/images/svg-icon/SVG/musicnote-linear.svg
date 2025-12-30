@@ -1,0 +1,10 @@
+<svg id="musicnote_linear" data-name="musicnote/linear" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <g id="vuesax_linear_musicnote" data-name="vuesax/linear/musicnote">
+    <g id="musicnote">
+      <path id="Vector" d="M8,4A4,4,0,1,1,4,0,4,4,0,0,1,8,4Z" transform="translate(3.97 14)" fill="none" stroke="#292d32" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-2" data-name="Vector" d="M0,14V0" transform="translate(11.97 4)" fill="none" stroke="#292d32" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-3" data-name="Vector" d="M2.63.138l4.42,1.47A3.052,3.052,0,0,1,9,4.308v1.17a1.881,1.881,0,0,1-2.63,1.9L1.95,5.908A3.052,3.052,0,0,1,0,3.208V2.028A1.873,1.873,0,0,1,2.63.138Z" transform="translate(11.98 1.972)" fill="none" stroke="#292d32" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-4" data-name="Vector" d="M0,0H24V24H0Z" fill="none" opacity="0"/>
+    </g>
+  </g>
+</svg>

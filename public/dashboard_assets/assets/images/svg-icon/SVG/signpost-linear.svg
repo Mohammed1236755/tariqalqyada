@@ -1,0 +1,12 @@
+<svg id="signpost_linear" data-name="signpost/linear" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <g id="vuesax_linear_signpost" data-name="vuesax/linear/signpost">
+    <g id="signpost">
+      <path id="Vector" d="M12.2,0H3.94A1.781,1.781,0,0,0,2.85.38L.66,2.13a1.742,1.742,0,0,0,0,2.73L2.85,6.61a1.742,1.742,0,0,0,1.09.38H12.2a1.746,1.746,0,0,0,1.75-1.75V1.74A1.743,1.743,0,0,0,12.2,0Z" transform="translate(5.02 2)" fill="none" stroke="#292d32" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-2" data-name="Vector" d="M1.75,0h8.26A1.781,1.781,0,0,1,11.1.38l2.19,1.75a1.742,1.742,0,0,1,0,2.73L11.1,6.61a1.742,1.742,0,0,1-1.09.38H1.75A1.746,1.746,0,0,1,0,5.24V1.74A1.743,1.743,0,0,1,1.75,0Z" transform="translate(5.05 12)" fill="none" stroke="#292d32" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-3" data-name="Vector" d="M0,3V0" transform="translate(12 9)" fill="none" stroke="#292d32" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-4" data-name="Vector" d="M0,3V0" transform="translate(12 19)" fill="none" stroke="#292d32" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-5" data-name="Vector" d="M0,0H6" transform="translate(9 22)" fill="none" stroke="#292d32" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-6" data-name="Vector" d="M0,0H24V24H0Z" fill="none" opacity="0"/>
+    </g>
+  </g>
+</svg>

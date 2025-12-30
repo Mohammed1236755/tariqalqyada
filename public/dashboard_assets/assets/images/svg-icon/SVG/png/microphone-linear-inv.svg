@@ -1,0 +1,11 @@
+<svg id="microphone_linear" data-name="microphone/linear" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <g id="vuesax_linear_microphone" data-name="vuesax/linear/microphone">
+    <g id="microphone">
+      <path id="Vector" d="M6,17a6,6,0,0,0,6-6V6A6,6,0,0,0,0,6v5A6,6,0,0,0,6,17Z" transform="translate(6 2)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-2" data-name="Vector" d="M0,0V2A9,9,0,0,0,18,2V0" transform="translate(3 11)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-3" data-name="Vector" d="M0,.487a8,8,0,0,1,5.5,0" transform="translate(9.11 6.992)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-4" data-name="Vector" d="M0,.248a6.926,6.926,0,0,1,3.67,0" transform="translate(10.03 10.232)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-5" data-name="Vector" d="M0,0H24V24H0Z" fill="none" opacity="0"/>
+    </g>
+  </g>
+</svg>

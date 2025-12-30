@@ -1,0 +1,13 @@
+<svg id="wifi_linear" data-name="wifi/linear" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <g id="vuesax_linear_wifi" data-name="vuesax/linear/wifi">
+    <g id="wifi">
+      <g id="Group">
+        <path id="Vector" d="M0,2.49a11.353,11.353,0,0,1,14.19,0" transform="translate(4.91 9.35)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        <path id="Vector-2" data-name="Vector" d="M0,3.51a16,16,0,0,1,20,0" transform="translate(2 4.85)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        <path id="Vector-3" data-name="Vector" d="M0,1.83a8.317,8.317,0,0,1,10.41,0" transform="translate(6.79 13.66)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        <path id="Vector-4" data-name="Vector" d="M0,.915a4.166,4.166,0,0,1,5.21,0" transform="translate(9.4 18.235)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+      <path id="Vector-5" data-name="Vector" d="M0,0H24V24H0Z" fill="none" opacity="0"/>
+    </g>
+  </g>
+</svg>

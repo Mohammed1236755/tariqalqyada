@@ -1,0 +1,10 @@
+<svg id="align-top_linear" data-name="align-top/linear" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <g id="vuesax_linear_align-bottom" data-name="vuesax/linear/align-bottom">
+    <g id="align-bottom">
+      <path id="Vector" d="M5.5,0V11.8c0,1.5-.64,2.1-2.23,2.1H2.23C.64,13.9,0,13.3,0,11.8V0" transform="translate(13.76 5.1)" fill="none" stroke="#292d32" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-2" data-name="Vector" d="M0,0H24V24H0Z" fill="none" opacity="0"/>
+      <path id="Vector-3" data-name="Vector" d="M0,0V6.8C0,8.3.64,8.9,2.23,8.9H3.27c1.59,0,2.23-.6,2.23-2.1V0" transform="translate(5.26 5.1)" fill="none" stroke="#292d32" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-4" data-name="Vector" d="M0,0H20" transform="translate(2 5)" fill="none" stroke="#292d32" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+    </g>
+  </g>
+</svg>

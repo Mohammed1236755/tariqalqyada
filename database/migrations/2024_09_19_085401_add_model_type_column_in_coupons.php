@@ -1,0 +1,30 @@
+<?php
+
+declare(strict_types=1);
+
+use App\Models\Coupon;
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class() extends Migration
+{
+    public function up(): void
+    {
+        Schema::table($this->table(), static function (Blueprint $table) {
+            $table->string('model_name')
+                ->default('order')
+                ->after('type');
+        });
+    }
+
+    public function down(): void
+    {
+        Schema::dropColumns($this->table(), ['model_name']);
+    }
+
+    private function table(): string
+    {
+        return (new Coupon())->getTable();
+    }
+};

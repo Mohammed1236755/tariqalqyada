@@ -1,0 +1,14 @@
+<svg id="hospital_linear" data-name="hospital/linear" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <g id="vuesax_linear_hospital" data-name="vuesax/linear/hospital">
+    <g id="hospital">
+      <path id="Vector" d="M0,0H20" transform="translate(2 22)" fill="#FFFFFF" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-2" data-name="Vector" d="M14,0H4C1,0,0,1.79,0,4V20H18V4C18,1.79,17,0,14,0Z" transform="translate(3 2)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-3" data-name="Vector" d="M5.07,0H.94A.945.945,0,0,0,0,.94V7H6V.94A.924.924,0,0,0,5.07,0Z" transform="translate(8.99 15)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <g id="Group">
+        <path id="Vector-4" data-name="Vector" d="M0,0V5" transform="translate(12 6)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        <path id="Vector-5" data-name="Vector" d="M0,0H5" transform="translate(9.5 8.5)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+      <path id="Vector-6" data-name="Vector" d="M0,0H24V24H0Z" fill="none" opacity="0"/>
+    </g>
+  </g>
+</svg>

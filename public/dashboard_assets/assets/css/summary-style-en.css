@@ -1,0 +1,20 @@
+
+.reports-summary .dateRange-input .icon {
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+
+.reports-summary .dateRange-input #summaryDateRange, 
+.reports-summary .dateRange-input #summaryDateRangeSubscription {
+    padding: 10px 40px 10px 15px;
+}
+
+.reports-summary .dateRange-input #summaryDateRange .arrowIcon, 
+.reports-summary .dateRange-input #summaryDateRangeSubscription .arrowIcon {
+    left: auto;
+    right: 13px;
+}

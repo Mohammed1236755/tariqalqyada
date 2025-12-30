@@ -1,0 +1,50 @@
+
+incase was ip changed give the user a different location or timezone
+
+اضافة اعداد خاص بال timezone الخاصة بك
+
+عمل chunking في رفع ملف ال reels
+
+حل مشكلة الانيميشن بالسايد بار مع علي
+
+post tests
+
+login socialite test
+
+Storage::tempraryurl
+
+payment test
+
+signed url
+
+order with coupon test
+
+make datatable with sortable column
+
+add validation on subscriptions email
+
+إصلاح ال sortable 
+في حالة ال pagnation
+
+coupon test with order
+
+store coupon to order as json
+
+payment_upon_receipt to cash on delivary    
+
+using laravel how do download something publicly stored in storage and delete the file after been downloaded
+
+selectAll button remove the 
+
+class_alias
+
+taging in laravel response cache
+
+
+filters for clients
+
+locations
+
+change the map to the selected country
+
+valdation for vacation

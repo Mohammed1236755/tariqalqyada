@@ -1,0 +1,9 @@
+<svg id="redo_linear" data-name="redo/linear" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <g id="vuesax_linear_redo" data-name="vuesax/linear/redo">
+    <g id="redo">
+      <path id="Vector" d="M13,10H5A5,5,0,1,1,5,0H16" transform="translate(3.87 8.31)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-2" data-name="Vector" d="M0,5.12,2.56,2.56,0,0" transform="translate(17.57 5.69)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-3" data-name="Vector" d="M0,0H24V24H0Z" transform="translate(24 24) rotate(180)" fill="none" opacity="0"/>
+    </g>
+  </g>
+</svg>

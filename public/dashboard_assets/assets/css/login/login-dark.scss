@@ -1,0 +1,116 @@
+body {
+	&.dark-theme {
+		.login_wrapper {
+			background-color: #272937;
+			.login_wrapper_inner {
+				background-color: #1D1E2B;
+			}
+			.m-title {
+				h3 {
+					color: #fff;
+				}
+			}
+			.form-group {
+				input {
+					background-color: #272937;
+					// background: #272937 !important;
+					border: 1px solid #272937;
+					color: #666;
+					&::placeholder {
+						color: #666666;
+					}
+					&:focus {
+						box-shadow: 0 0 0 4px #1D1E2B;
+						background-color: #272937;
+						background: #272937;
+					}
+				}
+				select {
+					background-color: #272937 !important;
+					background: #272937 !important;
+					border: 1px solid #272937;
+					color: #666;
+					&:focus {
+						box-shadow: 0 0 0 4px #2d2b2b;
+						background-color: #272937;
+						background: #272937;
+					}
+				}
+			}
+			.toggle-password {
+				color: #666666;
+			}
+			.footer_links {
+				li {
+					a {
+						color: #666666;
+						color: #fff;
+					}
+				}
+			}
+		}
+		.register-steps {
+			.register-steps_step {
+				p {
+					color: #fff;
+				}
+			}
+		}
+		.modal_styles {
+			.modal-content {
+				background-color: #1D1E2B;
+			}
+			.form-group {
+				input {
+					&:not([type=submit]) {
+						background: #272937 !important;
+						border: 1px solid #272937;
+						color: #666;
+					}
+					&:not([type=submit]):focus {
+						box-shadow: 0 0 0 4px #2d2b2b;
+						background-color: #272937;
+						background: #272937;
+					}
+				}
+				input[type=submit] {
+					border-color: transparent !important;
+				}
+			}
+			.modal-title {
+				color: #fff;
+			}
+			.m-link {
+				color: #fff;
+			}
+		}
+		.modal-backdrop {
+			background-color: rgba(30, 30, 31, 0.6) !important;
+		}
+
+        .was-validated .form-control:invalid, .form-control.is-invalid, .was-validated .custom-select:invalid, .custom-select.is-invalid {
+            box-shadow:0 0 2px 4px #cb3127;
+        }
+
+        .m-submit-btn button, .m-submit-btn a {
+            background-color: #560dc4;
+        }
+
+        .back_btn {
+            background-color: #272937;
+            color: #fff;
+        }
+
+        .login_wrapper .m-title p {
+            color: #fff;
+        }
+
+	}
+}
+body.dark-theme .login_wrapper .m-forget-password a,
+body.dark-theme .login_wrapper .m-new-register a {
+	color: #fff;
+}
+body.dark-theme .login_wrapper .footer_links li a svg, body.dark-theme .login_wrapper .footer_links li a path {
+	fill: #fff;
+}

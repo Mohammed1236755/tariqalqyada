@@ -1,0 +1,13 @@
+<svg id="smallcaps_linear" data-name="smallcaps/linear" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <g id="vuesax_linear_smallcaps" data-name="vuesax/linear/smallcaps">
+    <g id="smallcaps">
+      <path id="Vector" d="M0,3.36V1.85A1.852,1.852,0,0,1,1.85,0H14.77a1.852,1.852,0,0,1,1.85,1.85V3.36" transform="translate(1.99 2.57)" fill="none" stroke="#292d32" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-2" data-name="Vector" d="M0,14.78V0" transform="translate(10.3 3.32)" fill="none" stroke="#292d32" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-3" data-name="Vector" d="M0,0H5.58" transform="translate(6.9 18.1)" fill="none" stroke="#292d32" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-4" data-name="Vector" d="M0,0H7.01A1.319,1.319,0,0,1,8.33,1.32v.8" transform="translate(13.68 10.34)" fill="none" stroke="#292d32" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-5" data-name="Vector" d="M0,10.56V0" transform="translate(16.08 10.87)" fill="none" stroke="#292d32" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-6" data-name="Vector" d="M0,0H4.28" transform="translate(13.94 21.43)" fill="none" stroke="#292d32" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-7" data-name="Vector" d="M0,0H24V24H0Z" transform="translate(24 24) rotate(180)" fill="none" opacity="0"/>
+    </g>
+  </g>
+</svg>

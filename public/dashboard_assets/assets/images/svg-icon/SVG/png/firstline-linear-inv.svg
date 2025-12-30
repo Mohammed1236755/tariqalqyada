@@ -1,0 +1,12 @@
+<svg id="firstline_linear" data-name="firstline/linear" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <g id="vuesax_linear_firstline" data-name="vuesax/linear/firstline">
+    <g id="firstline">
+      <path id="Vector" d="M0,0H7" transform="translate(14 4.5)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-2" data-name="Vector" d="M0,0H7" transform="translate(14 9.5)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-3" data-name="Vector" d="M0,0H18" transform="translate(3 14.5)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-4" data-name="Vector" d="M0,0H18" transform="translate(3 19.5)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-5" data-name="Vector" d="M6,4.43V1.57C6,.45,5.55,0,4.42,0H1.57C.45,0,0,.45,0,1.57V4.42C0,5.55.45,6,1.57,6H4.42C5.55,6,6,5.55,6,4.43Z" transform="translate(3.5 4)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-6" data-name="Vector" d="M0,0H24V24H0Z" transform="translate(24 24) rotate(180)" fill="none" opacity="0"/>
+    </g>
+  </g>
+</svg>

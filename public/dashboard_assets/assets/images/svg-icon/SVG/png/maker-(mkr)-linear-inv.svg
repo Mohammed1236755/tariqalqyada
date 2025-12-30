@@ -1,0 +1,13 @@
+<svg id="maker-_mkr_linear" data-name="maker-(mkr)/linear" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <g id="vuesax_linear_maker-_mkr_" data-name="vuesax/linear/maker-(mkr)">
+    <g id="maker-_mkr_" data-name="maker-(mkr)">
+      <path id="BG_1" data-name="BG 1" d="M0,0H24V24H0Z" fill="none"/>
+      <path id="Vector" d="M20,10A10,10,0,1,1,10,0,10,10,0,0,1,20,10Z" transform="translate(2 2)" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <g id="Group">
+        <path id="Vector-2" data-name="Vector" d="M0,5V0L4.2,2.5V5" transform="translate(6.6 9.5)" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        <path id="Vector-3" data-name="Vector" d="M4.2,5V0L0,2.5V5" transform="translate(13.2 9.5)" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+      <path id="Vector-4" data-name="Vector" d="M0,0H24V24H0Z" fill="none" opacity="0"/>
+    </g>
+  </g>
+</svg>

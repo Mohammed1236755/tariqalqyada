@@ -1,0 +1,10 @@
+<svg id="sort_linear" data-name="sort/linear" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <g id="vuesax_linear_sort" data-name="vuesax/linear/sort">
+    <g id="sort">
+      <path id="Vector" d="M0,0H18" transform="translate(3 7)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-width="1.5"/>
+      <path id="Vector-2" data-name="Vector" d="M0,0H12" transform="translate(6 12)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-width="1.5"/>
+      <path id="Vector-3" data-name="Vector" d="M0,0H4" transform="translate(10 17)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-width="1.5"/>
+      <path id="Vector-4" data-name="Vector" d="M0,0H24V24H0Z" fill="none" opacity="0"/>
+    </g>
+  </g>
+</svg>

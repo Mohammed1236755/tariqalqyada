@@ -1,0 +1,14 @@
+<svg id="cloud-fog_linear" data-name="cloud-fog/linear" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <g id="vuesax_linear_cloud-fog" data-name="vuesax/linear/cloud-fog">
+    <g id="cloud-fog">
+      <g id="Group">
+        <path id="Vector" d="M.488,8.646c-3.2-8.93,10.33-12.49,11.88-3.12a5.062,5.062,0,0,1,4.03,3.12" transform="translate(3.802 2.974)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        <path id="Vector-2" data-name="Vector" d="M0,.41A3.882,3.882,0,0,1,1.67,0" transform="translate(14.54 8.52)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </g>
+      <path id="Vector-3" data-name="Vector" d="M0,0H16" transform="translate(4 15.03)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-4" data-name="Vector" d="M0,0H12" transform="translate(6 18.03)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-5" data-name="Vector" d="M0,0H6" transform="translate(9 21.03)" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-6" data-name="Vector" d="M0,0H24V24H0Z" fill="none" opacity="0"/>
+    </g>
+  </g>
+</svg>

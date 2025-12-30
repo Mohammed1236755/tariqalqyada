@@ -1,0 +1,10 @@
+<svg id="mouse_linear" data-name="mouse/linear" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <g id="vuesax_linear_mouse" data-name="vuesax/linear/mouse">
+    <g id="mouse">
+      <path id="Vector" d="M7.5,20A7.516,7.516,0,0,0,15,12.5v-5a7.5,7.5,0,0,0-15,0v5A7.516,7.516,0,0,0,7.5,20Z" transform="translate(4.5 2)" fill="none" stroke="#292d32" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-2" data-name="Vector" d="M1.5,5A1.5,1.5,0,0,1,0,3.5v-2a1.5,1.5,0,0,1,3,0v2A1.5,1.5,0,0,1,1.5,5Z" transform="translate(10.5 6)" fill="none" stroke="#292d32" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-3" data-name="Vector" d="M0,4V0" transform="translate(12 2)" fill="none" stroke="#292d32" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      <path id="Vector-4" data-name="Vector" d="M0,0H24V24H0Z" fill="none" opacity="0"/>
+    </g>
+  </g>
+</svg>
